@@ -1,0 +1,15 @@
+{
+  "name": "lamp-mean-lab",
+  "version": "1.0.0",
+  "description": "Group lamps and keep each group center",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/clone": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "skmeans": "0.9.7"
+  }
+}
